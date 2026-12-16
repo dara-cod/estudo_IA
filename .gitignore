@@ -1,0 +1,59 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Private keys and certificates
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.venv/
+venv/
+ENV/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs
+*.log
+logs/
+
+# Local databases and data
+*.sqlite
+*.sqlite3
+*.db
+data/
+local-data/
+
+# Docker persistent data (if bind mounts are used)
+postgres_data/
+redis_data/
+evolution_instances/
+ollama_data/
+
+# IDEs and editors
+.idea/
+.vscode/*.log
+*.code-workspace
+
+# Operating system
+.DS_Store
+Thumbs.db

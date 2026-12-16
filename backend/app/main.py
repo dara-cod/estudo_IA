@@ -1,7 +1,7 @@
 from fastapi import FastAPI
 from app.api.webhooks import router as webhook_router
 
-app = FastAPI(title="WhatsApp Personal Assistant", version="0.1.0")
+app = FastAPI(title="Assistente de WhatsApp", version="0.1.0")
 app.include_router(webhook_router)
 
 
